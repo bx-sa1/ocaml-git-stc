@@ -1,6 +1,6 @@
 {
   "course": "build-git",
-  "language": "c",
+  "language": "custom",
   "language_id": 1050,
   "entrypoint": "main.c",
   "version": 1,
