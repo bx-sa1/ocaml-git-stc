@@ -1,6 +1,6 @@
 {
   "course": "build-git",
-  "language": "custom",
+  "language": "ocaml",
   "language_id": 1050,
   "entrypoint": "main.c",
   "version": 1,
